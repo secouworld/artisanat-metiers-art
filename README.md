@@ -7,6 +7,10 @@
 ## Description
 Outils simples de gestion pour ateliers et métiers d’art.
 
+## Ressources disponibles
+
+[Préparer un projet d'atelier](docs/PREPARER-PROJET.md) et [fiche vierge](examples/fiche-projet.md), avec précautions et sources.
+
 ## Domaines / Métiers / Consoles concernés
 - Artisans
 - bijoutiers
@@ -22,7 +26,7 @@ Outils simples de gestion pour ateliers et métiers d’art.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et fiche vierge disponibles; les outils de gestion restent prévus.
 
 ## Classement et suivi
 
@@ -44,5 +48,5 @@ Outils simples de gestion pour ateliers et métiers d’art.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide et la fiche ci-dessus sont disponibles; les outils de gestion restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
